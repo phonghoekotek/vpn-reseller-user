@@ -1,0 +1,17 @@
+import { getPublicPricingPlansCore } from "./pricingPlansCore";
+
+export async function getPublicPricingPlans(debugPayload = null) {
+  try {
+    return await getPublicPricingPlansCore(debugPayload);
+  } catch (error) {
+    console.error("[pricingPlans.jsw] failed:", error);
+
+    return {
+      ok: false,
+      debugPayload,
+      rawPlans: [],
+      normalizedPlans: [],
+      message: error?.message || "pricingPlans.jsw failed",
+    };
+  }
+}

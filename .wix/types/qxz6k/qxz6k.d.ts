@@ -1,0 +1,46 @@
+/// <reference path="../masterPage/masterPage.d.ts" />
+type PageElementsMap = MasterPageElementsMap & {
+	"#pricingSection": $w.HiddenCollapsedElement;
+	"#text4": $w.Text;
+	"#plansRepeater": $w.Repeater;
+	"#planCardBox": $w.Box;
+	"#planNameText": $w.Text;
+	"#planImage": $w.Image;
+	"#priceText": $w.Text;
+	"#taglineText": $w.Text;
+	"#validText": $w.Text;
+	"#selectBtn": $w.Button;
+	"#line1": $w.HiddenCollapsedElement;
+	"#box13": $w.Box;
+	"#benefitsText": $w.Text;
+	"#benefitBox": $w.Box;
+	"#box17": $w.Box;
+	"#box46": $w.Box;
+	"#box44": $w.Box;
+	"#box28": $w.Box;
+	"#text7": $w.Text;
+	"#box25": $w.Box;
+	"#usernameInput": $w.TextInput;
+	"#errorMsg": $w.Box;
+	"#usernameMessage": $w.Text;
+	"#box22": $w.Box;
+	"#passwordInput": $w.TextInput;
+	"#box35": $w.Box;
+	"#autoGenerateCheckbox": $w.Checkbox;
+	"#box36": $w.Box;
+	"#showPasswordCheckbox": $w.Checkbox;
+	"#box30": $w.Box;
+	"#submitButton": $w.Button;
+	"#content": $w.Box;
+	"#box56": $w.Box;
+	"#box58": $w.Box;
+	"#dataset1": $w.AppController;
+	"#box61": $w.Box;
+	"#box93": $w.Box;
+	"#box94": $w.Box;
+	"#arrowIcon": $w.VectorImage;
+	"#box96": $w.Box;
+	"#passwordErrorBox": $w.Box;
+	"#passwordErrorText": $w.Text;
+	"#page1": $w.Page;
+}

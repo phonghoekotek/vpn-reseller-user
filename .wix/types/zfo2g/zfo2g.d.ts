@@ -1,0 +1,43 @@
+/// <reference path="../masterPage/masterPage.d.ts" />
+type PageElementsMap = MasterPageElementsMap & {
+	"#section4": $w.HiddenCollapsedElement;
+	"#box93": $w.Box;
+	"#vectorImage2": $w.VectorImage;
+	"#text2": $w.Text;
+	"#text3": $w.Text;
+	"#box95": $w.Box;
+	"#box97": $w.Box;
+	"#box98": $w.Box;
+	"#line1": $w.HiddenCollapsedElement;
+	"#useCurrentAccountBox": $w.Box;
+	"#box100": $w.Box;
+	"#vectorImage3": $w.VectorImage;
+	"#text5": $w.Text;
+	"#text6": $w.Text;
+	"#createNewAccountBox": $w.Box;
+	"#box101": $w.Box;
+	"#text9": $w.Text;
+	"#text8": $w.Text;
+	"#newAccountFeaturesText": $w.Text;
+	"#vectorImage5": $w.VectorImage;
+	"#box103": $w.Box;
+	"#box104": $w.Box;
+	"#box105": $w.Box;
+	"#box106": $w.Box;
+	"#box107": $w.Box;
+	"#box108": $w.Box;
+	"#box109": $w.Box;
+	"#box110": $w.Box;
+	"#box111": $w.Box;
+	"#box113": $w.Box;
+	"#text10": $w.Text;
+	"#renewCancelBtn": $w.Button;
+	"#box115": $w.Box;
+	"#box116": $w.Box;
+	"#renewContinueBtn": $w.Button;
+	"#box117": $w.Box;
+	"#box118": $w.Box;
+	"#box119": $w.Box;
+	"#currentAccountFeaturesText": $w.Text;
+	"#page1": $w.Page;
+}

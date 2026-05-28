@@ -1,0 +1,91 @@
+{
+  "typeAcquisition": {
+    "enable": true
+  },
+  "references": [
+    {
+      "path": ".wix/types/b2ueo/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/ctufv/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/dm2a7/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/dqud7/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/fnkjv/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/frcxq/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/kn6va/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/ntmxe/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/qxz6k/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/stz08/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/uml8a/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/w08qo/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/wshr1/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/xo1s2/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/yo9ph/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/zfo2g/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/adxbx/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/ajejs/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/dldnl/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/f5pyp/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/kggw3/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/nykj9/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/qgn50/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/qyg6y/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/vz6qj/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/masterPage/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/backend/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/public/jsconfig.json"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+import {
+  checkUsername as coreCheckUsername,
+  createVpnAccount as coreCreateVpnAccount,
+  getMyActivePlan as coreGetMyActivePlan,
+  registerMyVpnAccount as coreRegisterMyVpnAccount,
+  getVpnDashboardData as coreGetVpnDashboardData,
+  revealVpnPassword as coreRevealVpnPassword,
+  changeMyVpnPassword as coreChangeMyVpnPassword,
+  deleteMyVpnAccount as coreDeleteVpnAccount,
+  saveVpnDraft as coreSaveVpnDraft,
+  getVpnServerOptions as coreGetVpnServerOptions,
+  getVpnPortOptions as coreGetVpnPortOptions,
+  generateWireguardDownload as coreGenerateWireguardDownload,
+  generateOpenvpnDownload as coreGenerateOpenvpnDownload,
+  getMyExistingVpnAccountSummary as coreGetMyExistingVpnAccountSummary,
+} from "./vpnResellersCore.js";
+
+export async function checkUsername(username) {
+  return coreCheckUsername(username);
+}
+
+export async function createVpnAccount(params) {
+  return coreCreateVpnAccount(params);
+}
+
+export async function getMyActivePlan() {
+  return coreGetMyActivePlan();
+}
+
+export async function registerMyVpnAccount(params) {
+  return coreRegisterMyVpnAccount(params);
+}
+
+export async function getVpnDashboardData(params) {
+  return coreGetVpnDashboardData(params);
+}
+
+export async function revealVpnPassword() {
+  return coreRevealVpnPassword();
+}
+
+export async function changeMyVpnPassword(params) {
+  return coreChangeMyVpnPassword(params);
+}
+
+export async function deleteMyVpnAccount(params) {
+  return coreDeleteVpnAccount(params);
+}
+
+export async function saveVpnDraft() {
+  return coreSaveVpnDraft();
+}
+
+export async function getVpnServerOptions() {
+  return coreGetVpnServerOptions();
+}
+
+export async function getVpnPortOptions() {
+  return coreGetVpnPortOptions();
+}
+
+export async function generateWireguardDownload(params) {
+  return coreGenerateWireguardDownload(params);
+}
+
+export async function generateOpenvpnDownload(params) {
+  return coreGenerateOpenvpnDownload(params);
+}
+
+export async function getMyExistingVpnAccountSummary(username) {
+  return coreGetMyExistingVpnAccountSummary(username);
+}

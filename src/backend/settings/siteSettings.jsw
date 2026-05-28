@@ -1,0 +1,12 @@
+import {
+  findVpnSiteSettingsRecord as coreFindVpnSiteSettingsRecord,
+  getTermsPageSettings as coreGetTermsPageSettings,
+} from "./siteSettingsCore.js";
+
+export async function findVpnSiteSettingsRecord() {
+  return coreFindVpnSiteSettingsRecord();
+}
+
+export async function getTermsPageSettings() {
+  return coreGetTermsPageSettings();
+}
